@@ -1,0 +1,56 @@
+{
+  "model_name": "CIFAKE CNN",
+  "task": "Binary image classification: REAL vs AI-GENERATED",
+  "architecture": "Custom CNN",
+  "input": {
+    "type": "image",
+    "color_mode": "RGB",
+    "image_size": [
+      32,
+      32
+    ],
+    "normalization": "pixel_values_divided_by_255",
+    "input_range": [
+      0,
+      1
+    ]
+  },
+  "classes": {
+    "0": "REAL",
+    "1": "AI-GENERATED"
+  },
+  "decision": {
+    "threshold": 0.37854599952697754,
+    "positive_class": "AI-GENERATED",
+    "rule": "probability >= threshold"
+  },
+  "test_metrics": {
+    "accuracy": 0.9490462923,
+    "precision": 0.9448505698,
+    "recall": 0.9525306167,
+    "f1_score": 0.9486750499,
+    "roc_auc": 0.9892086953,
+    "average_precision": 0.9893059643
+  },
+  "confusion_matrix": {
+    "labels_order": [
+      "REAL",
+      "AI-GENERATED"
+    ],
+    "matrix": [
+      [
+        8924,
+        513
+      ],
+      [
+        438,
+        8789
+      ]
+    ]
+  },
+  "notes": [
+    "Threshold was selected using validation data.",
+    "Metrics reported here are from the held-out test split.",
+    "The model was trained and evaluated on CIFAKE."
+  ]
+}
