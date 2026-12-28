@@ -1,0 +1,29 @@
+{
+    "model": "EfficientNetB0_FineTuned",
+    "dataset": "OpenRL/DeepFakeFace",
+    "input_size": "224x224",
+    "threshold": 0.5499999999999998,
+    "validation": {
+        "balanced_accuracy": 0.7820259233231827,
+        "f1": 0.7679726595874528
+    },
+    "test": {
+        "accuracy": 0.7811070448307411,
+        "balanced_accuracy": 0.7796190176981883,
+        "precision_fake": 0.8021265560165975,
+        "recall_fake": 0.7287935909519322,
+        "f1_fake": 0.7637037037037037,
+        "roc_auc": 0.8758541208503509,
+        "confusion_matrix": [
+            [
+                3737,
+                763
+            ],
+            [
+                1151,
+                3093
+            ]
+        ],
+        "test_samples": 8744
+    }
+}
