@@ -1,0 +1,34 @@
+{
+    "model": "EfficientNetB0_FineTuned_v3",
+    "dataset": "PSR-328",
+    "input_size": "300x300",
+    "classes": [
+        "HUMAN_EDITED",
+        "AI_EDITED"
+    ],
+    "threshold": 0.54,
+    "validation": {
+        "roc_auc": 0.7468,
+        "balanced_accuracy": 0.7002,
+        "f1_ai_edited": 0.7484
+    },
+    "test": {
+        "accuracy": 0.7404,
+        "balanced_accuracy": 0.7256,
+        "precision_ai_edited": 0.7696,
+        "recall_ai_edited": 0.804,
+        "f1_ai_edited": 0.7864,
+        "roc_auc": 0.8051,
+        "confusion_matrix": [
+            [
+                178,
+                97
+            ],
+            [
+                79,
+                324
+            ]
+        ],
+        "test_samples": 678
+    }
+}
