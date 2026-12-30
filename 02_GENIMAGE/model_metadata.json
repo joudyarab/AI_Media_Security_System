@@ -1,0 +1,23 @@
+{
+    "model_name": "GenImage_MobileNetV2_Finetuned",
+    "input_shape": [
+        160,
+        160,
+        3
+    ],
+    "preprocessing": {
+        "resize": "tf.image.resize",
+        "size": [
+            160,
+            160
+        ],
+        "method": "bilinear",
+        "normalization": "mobilenet_v2.preprocess_input"
+    },
+    "labels": {
+        "0": "REAL",
+        "1": "FAKE"
+    },
+    "threshold": 0.5,
+    "model_file": "genimage_mobilenet_finetuned.keras"
+}
